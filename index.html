@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <center>
+        <h1>Tic Tac Toe</h1><br><br>
+        <div id="main">
+            <div  class="cell" onclick="playerclick(0)"></div>
+            <div class="cell" onclick="playerclick(1)"></div>
+            <div class="cell" onclick="playerclick(2)"></div>
+            <div class="cell" onclick="playerclick(3)"></div>
+            <div class="cell" onclick="playerclick(4)"></div>
+            <div class="cell" onclick="playerclick(5)"></div>
+            <div class="cell" onclick="playerclick(6)"></div>
+            <div class="cell" onclick="playerclick(7)"></div>
+            <div class="cell" onclick="playerclick(8)"></div>
+        </div>
+
+        <br><br>
+        <button id="restart" onclick="restart()">Restart</button>
+        <h2 id="Turn">O's Turn</h2>
+    </center>
+    <script src="script.js"></script>
+</body>
+
+</html>
